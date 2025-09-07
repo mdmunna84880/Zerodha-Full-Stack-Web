@@ -1,0 +1,28 @@
+footer{
+    background-color: #fbfbfb;
+    padding-top: 2rem;
+    border-top: 1px solid #dee2e6;
+}
+.footer-info{
+    font-size: 12px;
+}
+
+.footer-nav{
+    font-size: 12px;
+    display: flex;
+    margin-left: 10rem;
+    margin-right: 10rem;
+    margin-bottom: 2rem;
+    justify-content: space-between;
+}
+
+.org-profile{
+    margin-right: 7.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.telegram-margin{
+    margin-right: 10rem;
+}

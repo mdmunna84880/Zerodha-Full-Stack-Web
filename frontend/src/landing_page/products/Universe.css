@@ -1,0 +1,10 @@
+.text-desc{
+    align-self: baseline;
+    /* justify-self: center; */
+}
+.zerodha-universe{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    /* justify-items: baseline; */
+}

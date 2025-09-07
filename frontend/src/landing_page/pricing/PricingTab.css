@@ -1,0 +1,27 @@
+.tab-but{
+    color: #387ed1;
+    margin-left: 2.5rem;
+}
+
+.tab{
+    position: relative;
+}
+
+.tab-but:hover{
+    color: #666666;
+}
+
+.tab-but.active{
+   color: #666666;
+}
+
+.tab-underline {
+    position: absolute;
+    bottom: -18px;
+    left: 0px;
+    width: 150px;
+    height: 2.7px;
+    background: #387ed1;
+    border-radius: 2px;
+    transition: left 0.3s ease-out;
+}

@@ -1,0 +1,35 @@
+.support-hero{
+    height: 535.6px;
+    width: 100%;
+    background-color: #387ed1;
+    color: #fff;
+}
+
+.support-portal{
+    padding: 130px 192px 0 192px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.support-anchor{
+    text-decoration: none;
+    color: white;
+}
+
+.custome-anchor{
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 6px;
+    color: #fff;
+}
+
+.support-search{
+    padding: 30px 192px 0 192px;
+}
+
+.support-search-input{
+    width: 100%;
+    padding: 15px 20px;
+    border: none;
+    outline: none;
+}

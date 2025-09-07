@@ -1,0 +1,11 @@
+.free{
+    width: 50px;
+    height: 20px;
+    background-color: #4caf50;
+    position: relative;
+    border-radius: 0.1rem;
+}
+
+.free-text{
+    color: white;
+}

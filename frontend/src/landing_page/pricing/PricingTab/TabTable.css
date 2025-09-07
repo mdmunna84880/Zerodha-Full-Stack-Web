@@ -1,0 +1,36 @@
+.tab-table{
+    width: 100%;
+    border: 1px solid #ddd;
+    border-collapse: collapse;
+    color: #424242;
+}
+
+.t-heading-container{
+    border-bottom: 1px solid #ddd;
+    width: 20rem;
+    height: 3rem;
+}
+
+.th-heading{
+    font-weight: 450 !important;
+    text-align: center;
+}
+
+.tab-ul{
+    padding-left: 16px;
+}
+
+.tab-row:nth-child(even) {
+    background-color: #fafafb;
+}
+
+.tab-row:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.tab-data{
+    vertical-align: middle;
+    padding: 2rem 1rem 2rem 1rem;
+    font-size: 14px;
+}
+

@@ -1,0 +1,32 @@
+.charges{
+    margin: 5rem 11rem 4rem 11rem;
+}
+
+.charges-table{
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+    color: #424242;
+}
+
+.charges-th-container{
+    height: 3rem;
+    border: 1px solid #ddd;
+}
+
+.charges-body .charges-row{
+    height: 3rem;
+}
+
+.charges-row:nth-child(even){
+    background-color: #fafafb;
+}
+
+.charges-row:nth-child(odd){
+    background-color: #ffffff;
+}
+
+.charges-data, .charges-th{
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
