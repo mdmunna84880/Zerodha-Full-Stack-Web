@@ -60,7 +60,7 @@ return (
 );
 }
 
-const WatchListActions = ({uuid})=>{
+const WatchListActions = ()=>{
   function GrowTransition(props) {
     return <Grow {...props} timeout={300} />;
   }
